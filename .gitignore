@@ -1,0 +1,13 @@
+# Flutter
+flutter_app/build/
+flutter_app/.dart_tool/
+flutter_app/.packages
+flutter_app/pubspec.lock
+
+# Node.js
+visitor_api/node_modules/
+visitor_api/.env
+
+# عمومی
+.DS_Store
+*.log 
